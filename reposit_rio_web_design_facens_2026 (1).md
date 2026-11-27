@@ -221,3 +221,9 @@ web-design-facens-2026/
 - **TAKATU, Deivison S.** *Aula 04 - Mídias e Estilização em HTML*. Sorocaba: Centro Universitário FACENS, 2026. Slides de aula.
 - **TAKATU, Deivison S.** *SEO com HTML*. Sorocaba: Centro Universitário FACENS, 2026. Material didático.
 - **TAKATU, Deivison S.** *CSS: seletores, cores, tipografia e layouts básicos*. Sorocaba: Centro Universitário FACENS, 2026. Material didático.
+### Repositórios de Aula (Prof. Deivison S. Takatu)
+- **HTML:** [github.com/deivisontakatu/aula-html](https://github.com/deivisontakatu/aula-html)
+- **CSS:** [github.com/deivisontakatu/aula-css](https://github.com/deivisontakatu/aula-css)
+- **SCRUM:** [github.com/deivisontakatu/aula-scrum](https://github.com/deivisontakatu/aula-scrum)
+- **JavaScript:** [github.com/deivisontakatu/aula-javascript](https://github.com/deivisontakatu/aula-javascript)
+- **Aula React:** [github.com/deivisontakatu/aula-react](https://github.com/deivisontakatu/aula-react)
